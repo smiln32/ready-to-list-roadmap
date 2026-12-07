@@ -74,6 +74,8 @@ Do these in order, and stop when the money or time runs out:
 4. **Curb appeal and the entry:** NAR's 2025 Remodeling Impact Report estimates a new steel front door recovers about 100% of its cost. That's an estimate, not a promise.
 5. **Big or taste-driven items last** (dated kitchens and baths): handle them with a buyer credit or a price adjustment. NAR estimates a complete kitchen renovation recovers about 60%.
 
+**What agents most often recommend:** NAR's 2025 Profile of Home Staging asked agents which home preparations they recommend to sellers. The top five were decluttering (91%), whole-home cleaning (88%), improving curb appeal (77%), professional photos (76%) and minor repairs (75%). Paint touch-ups (67%) came ahead of painting walls (57%). This supports decluttering and cleaning first, and touch-ups before a full repaint.
+
 **Fix or credit:**
 - Fix safety items and anything a lender is likely to require. A credit usually won't satisfy a lender's repair condition.
 - Consider a credit for permit-heavy work, big items the buyer will want to choose, and anything that could uncover more work.
