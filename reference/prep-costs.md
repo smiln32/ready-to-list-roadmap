@@ -93,3 +93,15 @@ Do these in order, and stop when the money or time runs out:
 6. Exterior: landscaping, entry, outdoor spaces.
 7. Deep clean after the dusty work.
 8. Staging and photos last.
+
+**Surprise cushion:** hold back 10–20% of the repair budget for surprises and plan the work with the rest. Angi (July 2026), This Old House (June 2026) and NerdWallet (September 2026) all suggest a 10–20% contingency.
+
+## Why the plan is built this way
+
+These findings are about goals in general, not home selling. Using them here is our design choice.
+
+- People put off tasks they find unpleasant, and tasks with distant deadlines. Low confidence and impulsiveness add to it (Steel, 2007). So dreaded jobs get a tiny first step, early in the week.
+- Plans that say when, where and how to act ("if it's Saturday 9 a.m., then...") help people reach their goals (Gollwitzer & Sheeran, 2006). So each weekly task has a day and time.
+- Specific goals beat "do your best," and near-term subgoals help (Locke & Latham, 2002). So the plan has a ready date and dated milestones.
+- Goals work better with feedback on progress (Locke & Latham, 2002). So check-ins name the progress made against the ready date.
+- One quick, visible win early builds momentum (our design choice, not a research finding).

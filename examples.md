@@ -34,9 +34,9 @@ Two short examples. Same opening words, different answers, different plans. Toda
 - Fri, Apr 30: ready to list.
 
 **This week.**
-1. **Tuesday, Jan 5:** walk through the house with a notepad and list everything to do. Done = one list.
-2. **Thursday, Jan 7:** pick paint colors for the two rooms. Done = colors chosen and paint bought.
-3. **Saturday, Jan 9:** sort the garage into keep, donate and toss. Done = three piles.
+1. **Tuesday, Jan 5, 7 p.m.:** walk through the house with a notepad and list everything to do. Done = one list.
+2. **Wednesday, Jan 6, 7 p.m.:** if it's Wednesday evening, sort one garage shelf into keep, donate and toss (a tiny start on the garage). Done = one shelf sorted.
+3. **Saturday, Jan 9, 9 a.m.:** pick paint colors for the two rooms. Done = colors chosen and paint bought.
 
 Check in with me on Monday, Jan 11.
 
@@ -81,9 +81,9 @@ Want me to plan for March 12?
 - Fri, Mar 12: photos, ready to list.
 
 **This week.**
-1. **Tuesday, Jan 5:** call two roofers for quotes. Done = both visits booked.
-2. **Thursday, Jan 7:** list what you'd paint and how much paint you need. Done = a short shopping list.
-3. **Sunday, Jan 10:** sort one corner of the basement into keep, donate and toss. Done = that corner sorted.
+1. **Tuesday, Jan 5, 6 p.m.:** if it's Tuesday evening, call or email two roofers for quotes (a small first step). Done = both visits booked.
+2. **Wednesday, Jan 6, 6 p.m.:** sort one box in the basement into keep, donate and toss. Done = one box sorted.
+3. **Sunday, Jan 10, 2 p.m.:** list what you'd paint and how much paint you need. Done = a short shopping list.
 
 Check in with me on Monday, Jan 11.
 
