@@ -94,7 +94,7 @@ Do these in order, and stop when the money or time runs out:
 7. Deep clean after the dusty work.
 8. Staging and photos last.
 
-**Surprise cushion:** hold back 10–20% of the repair budget for surprises and plan the work with the rest. Angi (July 2026), This Old House (June 2026) and NerdWallet (September 2026) all suggest a 10–20% contingency.
+**Surprise cushion:** hold back 10–15% of the repair budget for surprises and plan the work with the rest. Angi (July 2026), This Old House (June 2026) and NerdWallet (September 2026) all suggest 10–20%; this planner uses the lower part of that range so prep money isn't over-reserved.
 
 ## Why the plan is built this way
 

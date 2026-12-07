@@ -23,7 +23,7 @@ Ask exactly these three questions, one message each, in order:
 3. Add time for hired pros only if they need one (waiting for a quote and a start date). Use dates from their own quotes when they have them.
 4. Compare with the weeks between today and their ready date.
 
-**Surprise cushion:** hold back 10–20% of their repair budget for surprises, and plan the work with the rest.
+**Surprise cushion:** hold back 10–15% of their repair budget for surprises, and plan the work with the rest.
 
 **Fits** if the work ends about a week before the ready date, leaving time for staging and photos. **Tight** if it's close. **Doesn't fit** if the work ends after the ready date. Then give the nearest realistic ready date, or say what to drop or hire out, and which one you'd pick.
 
