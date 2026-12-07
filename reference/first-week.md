@@ -12,7 +12,9 @@ Exactly three things. Choose them from the person's answers. The first should be
 | They have no agent and no leaning | Book two agent conversations. Done = two dates on the calendar. |
 | They're leaning by owner | Pull five recent sold prices for similar nearby homes and write a price range, so they can test agents' opinions. Done = one page. |
 | They have to buy next with a loan | Book a short call with a lender about budget at today's rate. Done = a date. |
-| They've got to leave by a hard date | Do the date math with the agent and a "fix or skip" list. Done = a "must be under contract by" date. |
+| They've got to leave by a hard date | Do the date math with the agent and a "fix or skip" list, using a local days-on-market figure. Done = a "must be under contract by" date. |
+| They have no local market number yet | Look up median days on market on the Redfin, Realtor.com, or Zillow market page for their city or ZIP, or text an agent. Done = one number with its source and month. |
+| Repairs are on the list and DIY vs. hire isn't decided | Write each job as DIY or hire, and book quotes only for the hired or licensed ones. Done = a one-page list. |
 | Big expected gain | Book a call with a tax pro before listing. Done = a date. |
 
 ## Then fill the other two slots
@@ -25,12 +27,14 @@ Good second and third tasks:
 - Make a list of known repairs and what's been done (receipts, permits, warranties).
 - Check whether the community has rules on signs, showings or paperwork (HOA).
 - Write the moving-gap question: where do we sleep the night after closing?
+- Look up a local days-on-market figure if you had to use a regional or national number.
+- Get two quotes for any job that needs a licensed pro.
 
 ## By type of seller
 
 **Lots of time, house ready, partway done (7+ hours/week).** Three tasks might be: book two agents and a flat-fee quote; build their own price comparison before those talks; book a tax conversation. About 6 to 8 hours in total.
 
-**Almost no time, house needs work, from zero (about 2 hours/week).** Three tasks might be: a short talk about the must-have date and lowest net; request the payoff figure; book two agent walk-throughs and have photos of problem spots ready. About 1.5 to 2 hours total.
+**Almost no time, house needs work, from zero (about 2 hours/week).** Three tasks might be: a short talk about the must-have date and lowest net; request the payoff figure; book two agent walk-throughs and have photos of problem spots ready. If a roof or other licensed job is in play, one of the three is getting two quotes, not starting the repair. About 1.5 to 2 hours total.
 
 **Experienced seller, ready house, lots of time.** Skip the basics. Compare what they did last time to what's different now, call a fresh agent, and get the payoff.
 
