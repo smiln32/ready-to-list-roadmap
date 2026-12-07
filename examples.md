@@ -25,6 +25,7 @@ Two short examples. Same opening words, different answers, different plans. Toda
 **Your April 30 date works.** Two rooms of paint and the garage are roughly 25 to 30 hours of your own time (a rough estimate). At 6 hours a week, that's about 5 weeks, and you have about 16.
 
 **Your dates.**
+- Fri, Jan 8: walk through and list the work.
 - Fri, Jan 29: garage cleared.
 - Fri, Mar 5: two rooms painted.
 - Fri, Apr 9: deep clean.
@@ -72,9 +73,10 @@ Want me to plan for March 12?
 **Planner:**
 
 **Your dates.**
+- Fri, Jan 8: walk through and list the work; start clearing the basement.
 - Fri, Jan 22: two roof quotes, with start dates.
 - Fri, Feb 19: roof fixed by a licensed roofer (adjust once a quote gives a real date).
-- Fri, Feb 26: basement cleared and painted.
+- Fri, Feb 26: basement cleared, then painted.
 - Fri, Mar 5: deep clean and stage.
 - Fri, Mar 12: photos, ready to list.
 

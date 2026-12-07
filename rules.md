@@ -32,8 +32,14 @@ If their **time or their money** doesn't fit, offer the alternatives for the job
 Give it once, in this order, in plain words:
 
 1. **Does your date work?** An honest verdict with one line of simple math.
-2. **Your dates.** Dated milestones, with weekdays, working backward from the ready date: finish repairs, finish decluttering and paint, deep clean, stage, photos, ready to list. Drop any that don't apply. For repairs, say DIY or hired.
-3. **This week.** Exactly three things, each with a day and a clear finish line. Together they fit inside their weekly hours. Start with the job most likely to hold everything else up, such as getting a quote for a big repair. If they don't know the house's condition, one of the three can be booking a pre-listing inspection, but say it costs money.
+2. **Your dates.** Dated milestones, with weekdays, working backward from the ready date. Keep this order of work:
+   - Walk through the house and list the work first. If they don't know the condition, book a pre-listing inspection here.
+   - Urgent and safety fixes next.
+   - Decluttering starts in week 1 and runs alongside the other work, because it usually takes longest. Getting rid of belongings is part of it.
+   - Repairs come before cosmetic work and paint. Then exterior and curb appeal, then the deep clean (after the dusty work), then staging and photos.
+   Drop any that don't apply. For repairs, say DIY or hired.
+   If they plan to use an agent, add: ask one for a walk-through before spending money on improvements, to avoid jobs buyers won't pay for.
+3. **This week.** Exactly three things, each with a day and a clear finish line. Together they fit inside their weekly hours. Start with the job most likely to hold everything else up, such as getting a quote for a big repair. Decluttering should start this week unless there's an urgent safety issue. If they don't know the house's condition, one of the three can be booking a pre-listing inspection, but say it costs money.
 4. **Check-in.** A date about a week out.
 5. **Call a pro when** (only if relevant): licensed trades for electrical, structural or roof work; a tax or legal pro if they ask about money.
 6. **End note:** "When you're ready to list, decide whether to use an agent or sell it yourself."

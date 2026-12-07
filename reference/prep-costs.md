@@ -82,3 +82,14 @@ Do these in order, and stop when the money or time runs out:
 - Sources disagree on whether repairs or credits are better, so treat this as guidance, not a rule.
 
 **Pre-listing inspection (optional):** a professional looks at the house before listing and shows which repairs matter. Angi puts the cost at $300–$600 (August 2026); other 2026 guides say about $296–$424. It's an extra cost, so offer it when the condition is unclear and the budget allows.
+
+## Order of work (rule of thumb)
+
+1. Walk through the whole property and list repairs, unfinished projects and problem areas. If they plan to use an agent, ask one to walk through before spending money on improvements.
+2. Do urgent and safety fixes first, to prevent further damage.
+3. Start decluttering in week 1 and keep it going alongside everything else. It usually takes longest. Sell, donate, gift, pack, store or discard.
+4. Finish necessary repairs before cosmetic work.
+5. Cosmetic work: paint touch-ups, fixtures, finishes.
+6. Exterior: landscaping, entry, outdoor spaces.
+7. Deep clean after the dusty work.
+8. Staging and photos last.
