@@ -26,7 +26,7 @@ Open a chat in the project and say something vague, like:
 
 > We want to sell our house in 2027.
 
-The planner will ask a handful of short questions, one at a time, then give you a dated plan and three things to do this week. If you already know your answers, you can give several at once.
+The planner will ask about 7 quick questions (some paired in the same message), then give you a dated plan and three things to do this week. If you already know your answers, you can give several at once.
 
 ## How the folder is built
 
