@@ -25,11 +25,41 @@ These are rough estimates to check against your own pace:
 
 Sourced time figures: painting one room often takes 2 to 8 hours (Angi, July 2026). Typical pre-listing prep (repairs, touch-ups, decluttering, cleaning) runs 2 to 5 weeks on the calendar (Opendoor, April 2026). A full kitchen remodel averages months (Houzz, 2026), so it rarely belongs in a ready-to-list plan.
 
-## DIY or hire
+## Alternatives for each job
 
-| Job | Usually DIY | Usually hire |
-|---|---|---|
-| Declutter, pack, clean, touch-up paint | Yes | When time is short and there's budget |
-| Painting rooms | If they have the skill and time | If not |
-| Small fixes | If they have the tools | Handyman if not |
-| Roof, electrical, structural, gas | No | Licensed pro |
+Offer two or three of these when time or money is tight. Only the prices listed here come from the sourced ranges above. Everything else is a rule of thumb.
+
+**Decluttering**
+- Do it yourself: sort room by room, keep, donate, toss.
+- Hire it out: a junk hauler, most pay $133–$372.
+- Cheaper or faster: one room at a time, or rent a storage unit or pod to clear space fast (rule of thumb, no price).
+
+**Small repairs**
+- Do it yourself: if they have the tools, like patching, caulking, a dripping faucet.
+- Hire it out: a handyman, $50–$80 an hour (self-employed); Thumbtack average job $134–$460. A leak repair runs $150–$850.
+- Cheaper or faster: fix only what a buyer would notice, and bundle small jobs into one handyman visit (rule of thumb).
+
+**Big repairs (roof, electrical, structural)**
+- Do it yourself: no. Use a licensed pro.
+- Hire it out: licensed pro. Roof repair, most pay $395–$1,970.
+- Cheaper or faster: offer a buyer credit instead of the repair, or sell as-is and price to match (rule of thumb).
+
+**Paint**
+- Do it yourself: one room often takes 2 to 8 hours.
+- Hire it out: whole-house interior, most pay $965–$3,090.
+- Cheaper or faster: paint only high-traffic rooms or bold-colored rooms (rule of thumb).
+
+**Deep cleaning**
+- Do it yourself: if they have the hours.
+- Hire it out: often $200–$400.
+- Cheaper or faster: one hired clean in the final week only; they do the everyday cleaning themselves (rule of thumb).
+
+**Staging**
+- Do it yourself: use what they own, just edit and rearrange.
+- Hire it out: most pay $830–$2,917.
+- Cheaper or faster: stage key rooms only, like the living room and main bedroom (rule of thumb).
+
+**Photos**
+- Do it yourself: good daylight phone photos, if selling by owner.
+- Hire it out: a photographer, or ask whether an agent's photos are included (no sourced price).
+- Cheaper or faster: ask the agent to include photos (rule of thumb).

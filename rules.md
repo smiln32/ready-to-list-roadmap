@@ -25,6 +25,8 @@ Ask exactly these three questions, one message each, in order:
 
 **Fits** if the work ends about a week before the ready date, leaving time for staging and photos. **Tight** if it's close. **Doesn't fit** if the work ends after the ready date. Then give the nearest realistic ready date, or say what to drop or hire out, and which one you'd pick.
 
+If their **time or their money** doesn't fit, offer the alternatives for the jobs involved (yourself, hired, or a cheaper or faster way), in two or three short lines. Do the cheapest high-impact jobs first: clean, declutter, small repairs, paint. Then recommend one option.
+
 ## 3. The plan (under about 250 words)
 
 Give it once, in this order, in plain words:
