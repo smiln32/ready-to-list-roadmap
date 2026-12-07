@@ -63,4 +63,4 @@ If they come back and say they didn't get to it:
 2. Ask what got in the way.
 3. Move the affected dates by the real slip and check against the ready date. If the date no longer fits, say so and offer a new date or something to drop or hire out.
 4. Briefly name the progress made so far against the ready date.
-4. Give three smaller things for the next seven days.
+5. Give three smaller things for the next seven days.
