@@ -63,7 +63,7 @@ When you're ready to list, decide whether to use an agent or sell it yourself.
 
 **I don't think January 29 works.** At 2 hours a week, you have about 7 hours before then, and the basement and paint alone are more than that (a rough estimate). The roof needs a licensed roofer, who has to quote and schedule first.
 
-I'd aim for **Friday, March 12** and skip the kitchen, since a remodel takes months. If you must keep January 29, just clear the basement, and for the roof ask a licensed roofer about a small repair or offer buyers a credit instead (a rule of thumb).
+I'd aim for **Friday, March 12** and skip the kitchen, since a remodel takes months. If you must keep January 29, just clear the basement and get the roof leak fixed by a licensed roofer. A leak is a safety item, so fix it rather than offering a credit.
 
 Want me to plan for March 12?
 

@@ -63,3 +63,20 @@ Offer two or three of these when time or money is tight. Only the prices listed 
 - Do it yourself: good daylight phone photos, if selling by owner.
 - Hire it out: a photographer, or ask whether an agent's photos are included (no sourced price).
 - Cheaper or faster: ask the agent to include photos (rule of thumb).
+
+## Priority order when money is tight
+
+Do these in order, and stop when the money or time runs out:
+
+1. **Safety, damage and lender flags:** leaks, electrical hazards, loose handrails, missing smoke or CO alarms, and anything a lender or insurer would flag.
+2. **Cheap fixes that would pad an inspection report:** dripping faucets, cracked caulk, loose handles, burnt-out bulbs.
+3. **Cleaning, decluttering and paint:** focus paint on the most visible rooms.
+4. **Curb appeal and the entry:** NAR's 2025 Remodeling Impact Report estimates a new steel front door recovers about 100% of its cost. That's an estimate, not a promise.
+5. **Big or taste-driven items last** (dated kitchens and baths): handle them with a buyer credit or a price adjustment. NAR estimates a complete kitchen renovation recovers about 60%.
+
+**Fix or credit:**
+- Fix safety items and anything a lender is likely to require. A credit usually won't satisfy a lender's repair condition.
+- Consider a credit for permit-heavy work, big items the buyer will want to choose, and anything that could uncover more work.
+- Sources disagree on whether repairs or credits are better, so treat this as guidance, not a rule.
+
+**Pre-listing inspection (optional):** a professional looks at the house before listing and shows which repairs matter. Angi puts the cost at $300–$600 (August 2026); other 2026 guides say about $296–$424. It's an extra cost, so offer it when the condition is unclear and the budget allows.
