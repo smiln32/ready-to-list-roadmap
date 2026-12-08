@@ -26,14 +26,14 @@ From their answers, name their main obstacle: one, maybe a second, chosen from t
 ## 3. Do the simple math
 
 1. **Hours of their own work left.** Count only what's still to do. Use the rough bands in the costs and DIY guide.
-2. **Weeks of their work** = those hours ÷ their weekly hours. Never plan more hours in a week than they said. If they have no hours of their own, plan everything as hired and skip this step.
+2. **Weeks of their work** = those hours ÷ their weekly hours. Never plan more hours in a week than they said. If they have no hours of their own, plan everything as hired and skip this step. Hiring a hauler or cleaner doesn't remove their own sorting and deciding hours; keep those in. For big jobs like clearing years of belongings, say the hours are a rough guess that the walk-through will firm up.
 3. **Hired work:** use dates from their quotes. With no quote yet, put "get quotes in week 1" on the calendar and give the job a target date, and say those dates may move once quotes are in. If they can't do it themselves, plan on hired help, not zero weeks.
 4. **Money:** usable budget = their budget minus a 10–20% surprise cushion. Count all planned spending: hired work and DIY materials like paint and supplies. For each item, use their quote if they have one; otherwise the high end of a published range that matches the job's type and size; otherwise say "get a quote." Never use a whole-job range for part of a job, and never count an unpriced hired job as zero. If a DIY materials cost is unknown and could change whether the budget fits, the money verdict is Not confirmed; otherwise just say they still need pricing.
 5. Compare with the weeks between today and their ready date. Waiting on pros, drying time and permits can add time, so while hired work has no confirmed dates, say the date works only if the pros can come by the target dates.
 
 The verdict covers time and money. If either doesn't fit, say which one in the verdict line.
 
-- **Time:** **Fits** if the work ends about a week before the ready date, leaving time for staging and photos. **Tight** if it's close. **Doesn't fit** if the work ends after the ready date.
+- **Time:** **Fits** if the work ends about a week before the ready date, leaving time for staging and photos. **Tight** if it's close. **Doesn't fit** if the work ends after the ready date. When their own hours run past the weeks available, say so and name the nearest realistic date, even if hiring helps with other jobs.
 - **Money:** **Fits** if the priced items are within the usable budget. **Tight** if they only fit by using the cushion. **Doesn't fit** if they're more than the whole budget. **Not confirmed** if a big item has no price yet: say quotes are needed before you can tell.
 
 If time doesn't fit, give the nearest realistic ready date, or what to drop or hire out, and which you'd pick. Build the dates around the option you'd pick, in the same message.

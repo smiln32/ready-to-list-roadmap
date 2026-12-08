@@ -26,6 +26,17 @@ Put every task through these, in order:
 
 When money is tight, use the spending order in the costs and DIY guide.
 
+## Usual milestones (in order)
+
+Walk-through, urgent repairs, declutter, bigger repairs and paint, small fixes, yard and entry, deep clean, staging, photos.
+
+## Common ways people stall (common sense, not research)
+
+- Stuck on sentimental items: set them aside in one box and keep sorting everything else.
+- Waiting on quotes that never come: ask two or three pros, and follow up after a week.
+- A half-finished DIY job: finish it or hire it out before starting another.
+- One missed week turning into four: come back, move the dates, and do one small task that week.
+
 ## Main obstacle → where to begin
 
 | Main obstacle | Week 1 looks like |
