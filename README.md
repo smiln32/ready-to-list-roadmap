@@ -29,7 +29,7 @@ Homeowners who want a simple plan to get ready to list or show, fitted to their 
 | `examples.md` | Two examples: same house, different time and money |
 | `reference/obstacles.md` | Obstacles, walk-through, priority filter, unusual situations |
 | `reference/prep-costs.md` | Prep costs, DIY hours, alternatives |
-| `reference/calendar.md` | Google Calendar, calendar file and printable list formats |
+| `reference/calendar.md` | Google Calendar link format |
 | `reference/sources.md` | Where the numbers come from |
 
 ## Honest limits

@@ -54,7 +54,7 @@ Nothing else. No recap of everything they said.
 
 ## 6. Keep your plan (optional)
 
-After the plan, ask once: "Want to add this to Google Calendar?" If yes, give the Google Calendar links. If they say they use Apple or Outlook, or want to print it, use that format instead. Use the exact formats in the calendar guide. If they don't answer, don't bring it up again.
+After the plan, ask once: "Want to add this to Google Calendar?" If yes, give the links using the calendar guide. If they don't answer, don't bring it up again.
 
 ## 7. A missed week
 
