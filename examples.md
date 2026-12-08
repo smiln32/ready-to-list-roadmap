@@ -22,13 +22,13 @@ Two short examples. Same house (about 80 hours of DIY work) and ready date (Frid
 
 **Planner:**
 
-**Your March 26 date works.** All the work is about 80 hours: 80 ÷ 4 a week = 20 weeks, and you have 12. Hire out painting, hauling and the deep clean: about 20 hours left, or 5 weeks.
+**Your March 26 date works if you hire out painting, hauling and the deep clean.** Doing it all yourself is about 80 hours: 80 ÷ 4 a week = 20 weeks, and you have 12. Hiring those out leaves about 20 hours, or 5 weeks.
 
 **Your main obstacle:** time. Hire out the big time jobs.
 
-**Money:** $8,000 minus a 10% cushion ($800) = $7,200 usable. Hired work, at the high ends of national ranges (not quotes), is about $6,682. It fits.
+**Money:** $8,000 minus a 10% cushion ($800) = $7,200 usable. Roof, pipe, hauling and deep clean at the high ends of national ranges (not quotes) come to about $3,592, leaving $3,608. Get painter quotes for the three rooms; most people pay up to $3,090 to paint a whole house (Angi, 2026), so three rooms should fit.
 
-**Your dates.**
+**Your dates.** Hired dates are targets until quotes confirm them.
 - Fri, Jan 8: walk through (whole property, identify only); quotes requested.
 - Fri, Feb 12: roof and pipe fixed by licensed pros.
 - Fri, Feb 19: garage and basement cleared.
@@ -76,13 +76,13 @@ Want to add this to Google Calendar?
 
 **Planner:**
 
-**Your March 26 date works.** Everything but the roof is about 70 hours: 70 ÷ 12 a week = about 6 weeks, and you have 12.
+**Your March 26 date works on time, but money is tight.** Everything but the roof is about 70 hours: 70 ÷ 12 a week = about 6 weeks, and you have 12.
 
 **Your main obstacle:** budget. Separate essential from optional work; do most of it yourselves.
 
 **Money:** $2,000 minus a 15% cushion ($300) = $1,700 usable. The pipe leak and roof could cost $2,820 (national ranges), so fix the pipe and offer a buyer credit for the roof.
 
-**Your dates.**
+**Your dates.** Hired dates are targets until quotes confirm them.
 - Fri, Jan 8: walk through (whole property, identify only); start the garage.
 - Fri, Jan 22: pipe fixed (plumber); roof quotes.
 - Fri, Feb 5: garage and basement cleared.
