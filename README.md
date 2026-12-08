@@ -31,7 +31,7 @@ Use a new chat for each person you try, so one plan doesn't carry into the next.
 | `identity.md` | Who the planner is and what it covers |
 | `rules.md` | The three questions, the diagnosis, the plan, missed weeks |
 | `examples.md` | Two examples: same house, different time and money |
-| `reference/obstacles.md` | Obstacles, walk-through, priority filter, unusual situations |
+| `reference/obstacles.md` | Walk-through, order of work, usual milestones, ways people stall, obstacles, unusual situations |
 | `reference/prep-costs.md` | Prep costs, DIY hours, alternatives |
 | `reference/calendar.md` | Google Calendar link format |
 | `reference/sources.md` | Where the numbers come from |
@@ -40,3 +40,4 @@ Use a new chat for each person you try, so one plan doesn't carry into the next.
 
 - No legal, tax or lending advice.
 - DIY hours are rough estimates.
+- Costs are national 2026 ranges, not quotes; local prices vary.
