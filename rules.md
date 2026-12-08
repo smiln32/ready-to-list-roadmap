@@ -38,7 +38,7 @@ The whole reply, from the verdict through the calendar offer, is under 250 words
 
 1. **Does your date work?** An honest verdict with one line of simple math.
 2. **Your main obstacle:** one line naming it and where they'll begin.
-3. **Money:** one line: the usable budget and whether their planned spending fits. Only if the verdict is Tight or Doesn't fit, add one short line on a hire-out fallback. A big item they're skipping gets one sentence.
+3. **Money:** one line: the usable budget and whether their planned spending fits. Only if the verdict is Tight or Doesn't fit, add the alternatives from the math step (two or three short lines, recommending one). A big item they're skipping gets one sentence.
 4. **Your dates.** Dated milestones with weekdays, working backward from the ready date, following the priority filter in the obstacles guide. For repairs, say DIY or hired.
 5. **This week.** Exactly three things, each written as an if-then with a day and time (for example, "Saturday 9 a.m.: clear the hall closet"), plus a clear finish line. Together they fit their weekly hours and free days. The first task is usually the walk-through, and week 1 starts on the main obstacle, including booking quotes when a pro is needed. For a dreaded job, give a tiny first step early in the week. Include one quick, visible win.
 6. **Check-in.** A date about a week out. Briefly name progress against the ready date. Suggest writing progress down weekly and sharing it with a partner or friend.
