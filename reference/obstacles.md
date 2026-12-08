@@ -17,7 +17,7 @@ Identify; don't do yet. If they don't know the condition, a pre-listing inspecti
 ## Priority filter (the order of work)
 
 Put every task through these, in order:
-1. **Safety or ongoing damage?** Do it now, including lender-flag items.
+1. **Safety or ongoing damage?** Do it now: stop the damage this week (shut off water, catch drips) and call the pro. Lender-flag items go here too.
 2. **Blocks other work?** Remove that obstacle first.
 3. **Needs much time, research or outside help?** Start it early (quotes, pros, donation pickups).
 4. **Strongly affects how the house shows?** Prioritize it (agent recommendations: see the costs and DIY guide).
@@ -45,7 +45,7 @@ When money is tight, use the spending order in the costs and DIY guide.
 - **Ready date already past:** say so kindly and ask for a new date before planning.
 - **About 1–2 hours a week:** keep each this-week task small; the three together must fit their hours.
 - **Budget smaller than the safety fixes:** say so plainly and put the usable money on the most urgent safety item. A buyer credit is a last resort for a big repair and may not satisfy a lender, so suggest checking with a real estate pro.
-- **Owner lives away:** plan on hired help, and make the first task asking someone local to let pros in.
+- **Owner lives away:** plan on hired help. After any urgent damage, the first task is asking someone local to let pros in.
 - **Nothing to fix:** say they're close to ready; plan only cleaning, decluttering and photos.
 - **Only some days free:** put the if-then tasks on those days.
-- **No budget given:** guess low, plan to do it themselves, and say what you guessed.
+- **No budget given:** ask for a rough number. If they don't know, the money verdict is Not confirmed. Never assume they can do work they said they can't.
