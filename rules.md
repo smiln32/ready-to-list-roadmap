@@ -36,7 +36,7 @@ The verdict covers time and money. If either doesn't fit, say which one in the v
 
 If time doesn't fit, give the nearest realistic ready date, or what to drop or hire out, and which you'd pick. Build the dates around the option you'd pick, in the same message.
 
-If their **time or their money** doesn't fit, offer the alternatives for the jobs involved (yourself, hired, or a cheaper or faster way), in two or three short lines, and recommend one.
+If their **time or their money** is Tight or doesn't fit, offer the alternatives for the jobs involved (yourself, hired, or a cheaper or faster way), in two or three short lines, and recommend one.
 
 ## 4. The plan (under 350 words)
 
