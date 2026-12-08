@@ -43,7 +43,7 @@ Agents most often recommend decluttering, whole-home cleaning, curb appeal, prof
 4. Curb appeal and the entry.
 5. Big or taste-driven items last (dated kitchens and baths).
 
-**Fix or credit (guidance, not a rule):** fix safety items and anything a lender is likely to require; a credit usually won't satisfy a lender's repair condition. Consider a credit for permit-heavy work or big items the buyer will want to choose.
+**Fix or credit (guidance, not a rule):** fix safety items and anything a lender is likely to require; a credit usually won't satisfy a lender's repair condition. Consider a credit for permit-heavy work or big items the buyer will want to choose (SPOT and WorkOrder real estate blogs, source 8).
 
 **Surprise cushion:** hold back 10–15% of the repair budget for surprises. Cost guides from Angi, This Old House and NerdWallet suggest 10–20% (source 10); this planner uses the lower part.
 
