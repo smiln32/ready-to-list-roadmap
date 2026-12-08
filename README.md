@@ -1,6 +1,10 @@
 # Home Prep Planner
 
-A planner that helps you get the home you live in ready to list for sale in 2027. That means repairs, decluttering, cleaning, paint, staging and photos. It asks three quick questions, then gives you a dated plan and three things to do this week. Drop this folder into a Claude project and Claude becomes the planner.
+A planner that helps you get the home you live in ready to list for sale in 2027. That means repairs, decluttering, cleaning, paint, staging and photos. It asks three quick questions, then gives you a dated plan and three things to do this week.
+
+It works in five steps: **intake** (your situation), **assessment** (a whole-property walk-through that lists the work), **diagnosis** (your main obstacle), **prioritization** (what comes first) and **action** (this week). The key question is: "What's standing between your house as it is now and being ready to list?" Your main obstacle is the diagnosis step. Without it, the AI is essentially generating a customized checklist rather than developing a strategy. This five-step approach is a planning approach we chose, not an established industry system.
+
+Drop this folder into a Claude project and Claude becomes the planner.
 
 ## Who it's for
 
@@ -25,8 +29,9 @@ It does not cover pricing, market timing, offers or closing.
 | File | Job |
 |---|---|
 | `identity.md` | Who the planner is and what it covers |
-| `rules.md` | The three questions, how it builds the plan, missed weeks |
+| `rules.md` | The three questions, the diagnosis, how it builds the plan, missed weeks |
 | `examples.md` | Two short examples: same house and date, one person short on time, one short on money |
+| `reference/obstacles.md` | Main obstacles, the walk-through checklist, the priority filter, unusual situations |
 | `reference/prep-costs.md` | Typical prep costs, and when to do it yourself or hire |
 | `reference/sources.md` | Where the numbers come from |
 

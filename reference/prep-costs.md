@@ -83,16 +83,9 @@ Do these in order, and stop when the money or time runs out:
 
 **Pre-listing inspection (optional):** a professional looks at the house before listing and shows which repairs matter. Angi puts the cost at $300–$600 (August 2026); other 2026 guides say about $296–$424. It's an extra cost, so offer it when the condition is unclear and the budget allows.
 
-## Order of work (rule of thumb)
+## Order of work
 
-1. Walk through the whole property and list repairs, unfinished projects and problem areas. If they plan to use an agent, ask one to walk through before spending money on improvements.
-2. Do urgent and safety fixes first, to prevent further damage.
-3. Start decluttering in week 1 and keep it going alongside everything else. It usually takes longest. Sell, donate, gift, pack, store or discard.
-4. Finish necessary repairs before cosmetic work.
-5. Cosmetic work: paint touch-ups, fixtures, finishes.
-6. Exterior: landscaping, entry, outdoor spaces.
-7. Deep clean after the dusty work.
-8. Staging and photos last.
+Use the priority filter in the obstacles guide. In short: walk through first, then safety and damage, then what blocks other work, then declutter early, and deep clean, staging and photos last.
 
 **Surprise cushion:** hold back 10–15% of the repair budget for surprises and plan the work with the rest. Angi (July 2026), This Old House (June 2026) and NerdWallet (September 2026) all suggest 10–20%; this planner uses the lower part of that range so prep money isn't over-reserved.
 
