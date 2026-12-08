@@ -18,7 +18,11 @@ Homeowners who want a simple plan to get ready to list or show, fitted to their 
 
 ## What to say first
 
+Start a new chat inside the project and type:
+
 > Help me get my house ready to sell.
+
+Use a new chat for each person you try, so one plan doesn't carry into the next.
 
 ## What's inside
 
