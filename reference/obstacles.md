@@ -1,5 +1,7 @@
 # Main obstacles, the walk-through, and unusual situations
 
+This guide is a planning approach chosen for this planner (whole-property walk-through, main obstacle, priority filter). It is common-sense guidance, not an established industry system or research finding.
+
 ## The whole-property walk-through (assessment)
 
 Walk through the whole property, including the garage, attic, closets, storage areas and exterior. In each area, list:
