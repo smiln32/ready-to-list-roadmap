@@ -1,6 +1,6 @@
 # Sources
 
-Checked December 6–7, 2026. National figures; local prices vary. "Source N" in other files points to the numbered entry here.
+Checked December 6–8, 2026. National figures; local prices vary. "Source N" in other files points to the numbered entry here.
 
 About the publishers: Angi is a home-services website that publishes national cost guides. HomeGuide is a website that publishes national home-repair cost guides.
 
@@ -8,7 +8,7 @@ About the publishers: Angi is a home-services website that publishes national co
 2. Angi, "How Long Does It Take to Paint a Room?" updated July 9, 2026. https://www.angi.com/articles/how-long-does-it-take-to-paint-a-room.htm
 3. HomeGuide, "2026 Plumber Cost Per Hour." https://homeguide.com/costs/plumber-cost
 4. Angi, "How Much Does Roof Repair Cost?" updated Oct 14, 2026. https://www.angi.com/articles/how-much-do-roof-repairs-cost.htm
-5. Angi, "How Much Does Professional House Cleaning Cost?" 2026. https://www.angi.com/articles/how-much-does-it-cost-hire-house-cleaner.htm
+5. Angi, "How Much Does Professional House Cleaning Cost?" updated Sep 29, 2026. https://www.angi.com/articles/how-much-does-it-cost-hire-house-cleaner.htm
 6. Angi, "How Much Does Junk Removal Cost?" updated Sep 30, 2026. https://www.angi.com/articles/how-much-does-junk-removal-cost.htm
 7. Angi, "What Is a Pre-Listing Home Inspection and Should You Get One?" updated Aug 1, 2026. https://www.angi.com/articles/what-pre-listing-home-inspection.htm
 8. Fix vs. credit: SPOT Real Estate. https://spot.realty/blog/pre-listing-repairs-versus-credits/ · WorkOrder. https://getworkorder.com/blog/seller-credits-vs-repairs-which-is-better-for-closing. SPOT Real Estate and WorkOrder are real estate and property-services company blogs; these are industry articles, not surveys.

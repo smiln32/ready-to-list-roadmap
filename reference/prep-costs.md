@@ -7,7 +7,7 @@ National ranges from 2026 cost guides, not quotes. Use a real quote if they have
 | Interior paint, whole house (pro) | Most pay $965–$3,090 | Angi cost guide, Oct 2026, source 1 |
 | Repair a plumbing leak | $150–$850 | HomeGuide cost guide, 2026, source 3 |
 | Roof repair | Most pay $395–$1,970 | Angi cost guide, Oct 2026, source 4 |
-| Deep clean | Often $200–$400 | Angi cost guide, 2026, source 5 |
+| Deep clean | Often $200–$400 | Angi cost guide, Sep 2026, source 5 |
 | Junk hauling | Most pay $133–$372; a large truckload up to $800 | Angi cost guide, Sep 2026, source 6 |
 | Pre-listing inspection (optional) | $300–$600 | Angi cost guide, Aug 2026, source 7 |
 
