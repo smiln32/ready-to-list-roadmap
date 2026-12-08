@@ -26,7 +26,7 @@ Your March 26 date works for your time if you hire out painting, hauling and cle
 
 Your main obstacle is time, so start by stopping the leaks and booking help.
 
-You have $7,200 to spend after setting aside $800 for surprises. The roof, plumbing leak and deep clean could cost up to about $3,220, and hauling a large truckload up to $800, based on Angi and HomeGuide's 2026 national guides (not quotes; local prices vary). That leaves about $3,180 for painting and supplies.
+You have $7,200 to spend after setting aside $800 for surprises. The roof, plumbing leak and deep clean could cost up to about $2,800, and hauling a large truckload up to $800, based on Angi and HomeGuide's 2026 national guides (not quotes; local prices vary). That leaves about $3,600 for painting and supplies.
 
 Here are your dates; hired work may move once quotes are in.
 - Friday, Jan 8: leaks contained, repairs booked and walk-through done.
@@ -88,7 +88,7 @@ Your March 26 date works for your time if the pros can come when planned, but yo
 
 Your main obstacle is money, so stop the leaks first and do the rest yourselves.
 
-You have $1,700 to spend after setting aside $300 for surprises. Fixing the roof and the plumbing leak could cost up to $2,820, based on Angi and HomeGuide's 2026 national guides (not quotes; local prices vary). Paint and supplies still need pricing.
+You have $1,700 to spend after setting aside $300 for surprises. Fixing the roof and the plumbing leak could cost up to $2,400, based on Angi and HomeGuide's 2026 national guides (not quotes; local prices vary). Paint and supplies still need pricing.
 - I'd fix the pipe first and put what's left toward the roof.
 - If the roof costs more, ask a real estate pro about a buyer credit or other options.
 
