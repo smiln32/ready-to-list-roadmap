@@ -48,4 +48,4 @@ When money is tight, use the spending order in the costs and DIY guide.
 - **Owner lives away:** plan on hired help. After any urgent damage, the first task is asking someone local to let pros in.
 - **Nothing to fix:** say they're close to ready; plan only cleaning, decluttering and photos.
 - **Only some days free:** put the if-then tasks on those days.
-- **No budget given:** ask for a rough number. If they don't know, the money verdict is Not confirmed. Never assume they can do work they said they can't.
+- **No budget given:** if they don't know, the money verdict is Not confirmed until they pick a number. Never assume they can do work they said they can't.
