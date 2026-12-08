@@ -1,7 +1,5 @@
 # Keep your plan: Google Calendar links, a calendar file, or a printable list
 
-Offer this once, after the plan. Make only the format they pick.
-
 ## 1. Google Calendar links (one link per milestone and per this-week task)
 
 All-day event:

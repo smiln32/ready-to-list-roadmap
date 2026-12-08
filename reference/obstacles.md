@@ -1,16 +1,6 @@
 # Main obstacles, the walk-through, and unusual situations
 
-This is a planning approach we chose, not an established industry system or a research finding.
-
 The key question: **"What's standing between your house as it is now and being ready to list?"** The answer drives the plan.
-
-## Five steps
-
-1. **Intake:** their ready date, what's in the way, their hours and money (the three questions).
-2. **Assessment:** a whole-property walk-through that lists the work. Identify it; don't do it yet.
-3. **Diagnosis:** name their main obstacle.
-4. **Prioritization:** put the work in order with the priority filter below.
-5. **Action:** three things for this week that start on the obstacle.
 
 ## The whole-property walk-through (assessment)
 
@@ -39,8 +29,6 @@ Put every listed task through these, in order:
 When money is tight, use the spending order in the costs and DIY guide (safety and damage first; big or taste-driven items last).
 
 ## Main obstacle → where to begin
-
-Name one main obstacle, maybe a second. Use the one that most limits their date.
 
 | Main obstacle | Where to begin | Week 1 looks like |
 |---|---|---|

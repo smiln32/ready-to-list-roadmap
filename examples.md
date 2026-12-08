@@ -1,8 +1,8 @@
 # Examples
 
-Two short examples. Same goal, same house list (about 80 hours of DIY work), same ready date: Friday, March 26, 2027 (81 days, about 12 weeks from today). Different time and money, different plans. Today is Monday, January 4, 2027 in both.
+Two short examples. Same goal, house list (about 80 hours of DIY work) and ready date (Friday, March 26, 2027, about 12 weeks out); different time and money. Today is Monday, January 4, 2027 in both.
 
-The house list: roof leak, leaking pipe under the sink, packed garage and basement, small fixes, paint in three rooms, yard cleanup, deep clean, staging and photos. Hour splits are rough estimates for this house.
+The house list: roof leak, leaking pipe under the sink, packed garage and basement, small fixes, paint in three rooms, yard cleanup, deep clean, staging and photos.
 
 ---
 

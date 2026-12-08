@@ -1,16 +1,14 @@
 # Home Prep Planner
 
-A planner that helps you get the home you live in ready to list for sale in 2027. That means repairs, decluttering, cleaning, paint, staging and photos. It asks three quick questions, then gives you a dated plan and three things to do this week. At the end, it asks if you want to add the plan to Google Calendar (Apple, Outlook and a printable list work too, if you ask).
+A planner that helps you get the home you live in ready to list for sale in 2027. It asks three quick questions, then gives you a dated plan and three things to do this week. At the end, it asks if you want to add the plan to Google Calendar (Apple, Outlook and a printable list work too, if you ask).
 
-It works in five steps: **intake** (your situation), **assessment** (a whole-property walk-through that lists the work), **diagnosis** (your main obstacle), **prioritization** (what comes first) and **action** (this week). The key question is: "What's standing between your house as it is now and being ready to list?" Your main obstacle is the diagnosis step. Without it, the AI is essentially generating a customized checklist rather than developing a strategy. This five-step approach is a planning approach we chose, not an established industry system.
+The key question is: "What's standing between your house as it is now and being ready to list?" Your main obstacle is the diagnosis step. Without it, the AI is essentially generating a customized checklist rather than developing a strategy. This is a planning approach we chose, not an established industry system.
 
 Drop this folder into a Claude project and Claude becomes the planner.
 
 ## Who it's for
 
 Homeowners who want their house ready to list or show, and want a simple plan that fits their time and budget. Two people with different answers get different plans.
-
-It does not cover pricing, market timing, offers or closing.
 
 ## Set it up (about two minutes)
 
@@ -39,5 +37,4 @@ It does not cover pricing, market timing, offers or closing.
 ## Honest limits
 
 - It plans. It does not give legal, tax or lending advice.
-- Cost ranges are national figures from 2026 cost guides, not quotes. Local prices vary.
 - Hours needed for DIY prep are rough estimates. Check them against your own pace and real quotes.

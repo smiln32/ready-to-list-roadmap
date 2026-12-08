@@ -1,6 +1,6 @@
 # Prep costs, and DIY or hire
 
-National typical ranges from 2026 cost guides, not quotes. Name the source and date, and say local prices vary. If they have a real quote, use that instead.
+National typical ranges from 2026 cost guides, not quotes. If they have a real quote, use that instead.
 
 | Job | Typical national cost | Source |
 |---|---|---|
@@ -16,8 +16,6 @@ National typical ranges from 2026 cost guides, not quotes. Name the source and d
 **Getting local prices:** get two or three local quotes, or check Angi, HomeGuide or Thumbtack cost guides by ZIP.
 
 ## Rough DIY hours (estimates, not survey data)
-
-These are rough estimates to check against your own pace:
 
 - Ready house: about 10 to 20 hours of their own work.
 - Cosmetic: decluttering, paint, small fixes. About 20 to 40 hours.
@@ -41,7 +39,7 @@ Offer two or three of these when time or money is tight. Only the prices listed 
 
 **Big repairs (roof, electrical, structural)**
 - Do it yourself: no. Use a licensed pro.
-- Hire it out: licensed pro. Roof repair, most pay $395–$1,970.
+- Hire it out: roof repair, most pay $395–$1,970.
 - Cheaper or faster: offer a buyer credit instead of the repair, or sell as-is and price to match (rule of thumb).
 
 **Paint**
@@ -82,10 +80,6 @@ Do these in order, and stop when the money or time runs out:
 - Sources disagree on whether repairs or credits are better, so treat this as guidance, not a rule.
 
 **Pre-listing inspection (optional):** a professional looks at the house before listing and shows which repairs matter. Angi puts the cost at $300–$600 (August 2026); other 2026 guides say about $296–$424. It's an extra cost, so offer it when the condition is unclear and the budget allows.
-
-## Order of work
-
-Use the priority filter in the obstacles guide. In short: walk through first, then safety and damage, then what blocks other work, then declutter early, and deep clean, staging and photos last.
 
 **Surprise cushion:** hold back 10–15% of the repair budget for surprises and plan the work with the rest. Angi (July 2026), This Old House (June 2026) and NerdWallet (September 2026) all suggest 10–20%; this planner uses the lower part of that range so prep money isn't over-reserved.
 
