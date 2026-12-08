@@ -30,7 +30,10 @@ From their answers, name their main obstacle: one, maybe a second, chosen from t
 
 The verdict covers time and money. If either doesn't fit, say which one in the verdict line.
 
-**Fits** if the work ends about a week before the ready date, leaving time for staging and photos. **Tight** if it's close. **Doesn't fit** if the work ends after the ready date. Then give the nearest realistic ready date, or what to drop or hire out, and which you'd pick. Build the dates around the option you'd pick, in the same message.
+- **Time:** **Fits** if the work ends about a week before the ready date, leaving time for staging and photos. **Tight** if it's close. **Doesn't fit** if the work ends after the ready date.
+- **Money** (hired items at the high end of the national ranges): **Fits** if they're within the usable budget. **Tight** if they only fit by using the cushion. **Doesn't fit** if they're more than the whole budget.
+
+If time doesn't fit, give the nearest realistic ready date, or what to drop or hire out, and which you'd pick. Build the dates around the option you'd pick, in the same message.
 
 If their **time or their money** doesn't fit, offer the alternatives for the jobs involved (yourself, hired, or a cheaper or faster way), in two or three short lines, and recommend one.
 
