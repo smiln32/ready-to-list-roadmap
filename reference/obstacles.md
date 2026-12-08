@@ -17,7 +17,7 @@ Identify; don't do yet. If they don't know the condition, a pre-listing inspecti
 ## Priority filter (the order of work)
 
 Put every task through these, in order:
-1. **Safety or ongoing damage?** Do it now: stop the damage this week (shut off water, catch drips) and call the pro. Lender-flag items go here too.
+1. **Safety or ongoing damage?** Do it now: as soon as they mention it, make a safe stopgap (shut off water, catch drips) and call the pro. Lender-flag items go here too.
 2. **Blocks other work?** Remove that obstacle first.
 3. **Needs much time, research or outside help?** Start it early (quotes, pros, donation pickups).
 4. **Strongly affects how the house shows?** Prioritize it (agent recommendations: see the costs and DIY guide).

@@ -27,7 +27,7 @@ Offer two or three of these when time or money is tight.
 
 - **Declutter:** do it yourselves, donation pickup, junk hauler, dumpster rental.
 - **Small repairs:** do it yourselves, handyman, fix only what buyers notice.
-- **Big repairs (roof, electrical, structural):** licensed pro only; buyer credit; sell as-is.
+- **Big repairs (roof, electrical, structural):** licensed pro only; ask a real estate pro about a buyer credit or selling as-is.
 - **Paint:** do it yourselves, hired painter, touch-ups or high-traffic rooms only.
 - **Deep cleaning:** do it yourselves, hired cleaners, one hired clean before photos.
 - **Staging:** use what you own, stage key rooms only, hired stager.
@@ -43,7 +43,7 @@ Agents most often recommend decluttering, whole-home cleaning, curb appeal, prof
 4. Curb appeal and the entry.
 5. Big or taste-driven items last (dated kitchens and baths).
 
-**Fix or credit (guidance, not a rule):** fix safety items and anything a lender is likely to require; a credit usually won't satisfy a lender's repair condition. Consider a credit for permit-heavy work or big items the buyer will want to choose (SPOT and WorkOrder real estate blogs, source 8).
+**Fix or credit (guidance, not a rule):** fix safety items and anything a lender is likely to require; a credit usually won't satisfy a lender's repair condition. Whether a credit makes sense for permit-heavy work or big items the buyer will want to choose is a question for a real estate pro (SPOT and WorkOrder real estate blogs, source 8).
 
 **Surprise cushion:** hold back 10–20% of the repair budget for surprises, as the Angi, This Old House and NerdWallet cost guides suggest (source 10).
 

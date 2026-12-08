@@ -19,3 +19,4 @@ About the publishers: Angi is a home-services website that publishes national co
 13. Locke, E. A., & Latham, G. P. (2002). American Psychologist, 57(9), 705–717. A review of goal-setting research in a peer-reviewed psychology journal. https://psycnet.apa.org/record/2002-15790-003
 14. Harkin et al. (2016). Psychological Bulletin, 142(2), 198–229. A meta-analysis of progress-monitoring research in a peer-reviewed psychology journal. https://doi.org/10.1037/bul0000025
 15. EPA, "Protect Your Family from Sources of Lead": homes built before 1978 probably contain lead-based paint. https://www.epa.gov/lead/protect-your-family-sources-lead
+16. EPA, "Reduce the Risk from Lead Exposure at Home": renovation or repair that disturbs painted surfaces in older homes may create large amounts of lead dust; if you must sand, wet the area first. https://www.epa.gov/lead/reduce-risk-lead-exposure-home
