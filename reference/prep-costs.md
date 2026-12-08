@@ -45,7 +45,7 @@ Agents most often recommend decluttering, whole-home cleaning, curb appeal, prof
 
 **Fix or credit (guidance, not a rule):** fix safety items and anything a lender is likely to require; a credit usually won't satisfy a lender's repair condition. Consider a credit for permit-heavy work or big items the buyer will want to choose (SPOT and WorkOrder real estate blogs, source 8).
 
-**Surprise cushion:** hold back 10–15% of the repair budget for surprises. (Angi, This Old House and NerdWallet cost guides, source 10)
+**Surprise cushion:** hold back 10–20% of the repair budget for surprises, as the Angi, This Old House and NerdWallet cost guides suggest (source 10).
 
 ## Why the plan is built this way
 

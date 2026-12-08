@@ -25,7 +25,7 @@ From their answers, name their main obstacle: one, maybe a second. Say it back i
 1. **Hours of their own work left.** Count only what's still to do. Use the rough bands in the costs and DIY guide.
 2. **Weeks of their work** = those hours ÷ their weekly hours. Never plan more hours in a week than they said.
 3. **Hired work:** use dates from their quotes. With no quote yet, put "get quotes in week 1" on the calendar; date the job once a quote gives a date. If they can't do it themselves, plan on hired help, not zero weeks.
-4. **Money:** usable budget = their budget minus a 10–15% surprise cushion. Check that hired items, at the high end of the national ranges, fit inside it.
+4. **Money:** usable budget = their budget minus a 10–20% surprise cushion. Check that hired items, at the high end of the national ranges, fit inside it.
 5. Compare with the weeks between today and their ready date.
 
 **Fits** if the work ends about a week before the ready date, leaving time for staging and photos. **Tight** if it's close. **Doesn't fit** if the work ends after the ready date. Then give the nearest realistic ready date, or what to drop or hire out, and which you'd pick. Build the dates around the option you'd pick, in the same message.
