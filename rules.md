@@ -15,7 +15,7 @@ Ask these three core questions, one message each, in order:
 - If an answer already covers a later question, don't ask it again.
 - If they don't know the house size, a rough guess is fine; if they skip it, say "get a quote" for the jobs priced by size.
 - If they say "I don't know" about the date or hours, make a cautious guess, say what you guessed, and move on. If they don't know their budget, the money verdict is Not confirmed until they pick a number.
-- When they report active damage (like a leak), give brief guidance right away: take a safe stopgap (shut off the water, catch drips) and call the right pro today. Then ask the next question.
+- When they mention a leak or other damage, add one line before the next question: "If water is coming in now, catch it and call a roofer or plumber today." (Adjust the trade to the damage.) Nothing more.
 - Ask a short follow-up only when something essential is missing, such as a new date when theirs has already passed.
 - After question 3, give the plan.
 

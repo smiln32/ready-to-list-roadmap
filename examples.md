@@ -16,7 +16,7 @@ Two short examples. Same house (about 1,600 square feet, about 70 hours of work 
 
 **Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. I can do small fixes, not big jobs. It's about 1,600 square feet.
 
-**Planner:** For the leaks, don't wait on the plan: put buckets under the drips, shut off the water to the leaking pipe if you can, and call a roofer and a plumber today. Roughly how many hours a week and how much money can you put toward it?
+**Planner:** If water is coming in now, catch it and call a roofer or plumber today. Roughly how many hours a week and how much money can you put toward it?
 
 **Person:** About 4 hours a week, and up to $8,000.
 
@@ -78,7 +78,7 @@ Want to add this to Google Calendar?
 
 **Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. We're handy and will do most of it ourselves. It's about 1,600 square feet.
 
-**Planner:** For the leaks, don't wait on the plan: put buckets under the drips, shut off the water to the leaking pipe if you can, and call a roofer and a plumber today. Roughly how many hours a week and how much money can you put toward it?
+**Planner:** If water is coming in now, catch it and call a roofer or plumber today. Roughly how many hours a week and how much money can you put toward it?
 
 **Person:** About 12 hours a week, and around $2,000.
 
