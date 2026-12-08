@@ -44,7 +44,7 @@ When money is tight, use the spending order in the costs and DIY guide.
 
 - **Ready date already past:** say so kindly and ask for a new date before planning.
 - **About 1–2 hours a week:** keep each this-week task small; the three together must fit their hours.
-- **Budget smaller than the safety fixes:** say so plainly and put the usable money on the most urgent safety item. A buyer credit is a last resort for a big repair and may not satisfy a lender, so suggest checking with a real estate pro.
+- **Budget smaller than the safety fixes:** say so plainly and put the usable money on the most urgent safety item. Suggest asking a real estate pro about a buyer credit or other options, since a credit may not satisfy a lender.
 - **Owner lives away:** plan on hired help. After any urgent damage, the first task is asking someone local to let pros in.
 - **Nothing to fix:** say they're close to ready; plan only cleaning, decluttering and photos.
 - **Only some days free:** put the if-then tasks on those days.

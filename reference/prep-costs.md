@@ -35,7 +35,7 @@ Offer two or three of these when time or money is tight.
 
 Agents most often recommend decluttering, whole-home cleaning, curb appeal, professional photos and minor repairs (NAR agent survey, 2025, source 9).
 
-## Priority order when money is tight
+## Priority order when money is tight (our design choice)
 
 1. Safety, damage and lender flags.
 2. Cheap fixes that would pad an inspection report.

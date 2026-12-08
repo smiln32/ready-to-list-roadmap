@@ -17,7 +17,7 @@ https://calendar.google.com/calendar/render?action=TEMPLATE&text=<title>&dates=Y
 
 **Encoding:**
 
-- Space = `%20`, comma = `%2C`, semicolon = `%3B`, parentheses = `%28` `%29`, ampersand = `%26`, `#` = `%23`.
+- Space = `%20`, comma = `%2C`, colon = `%3A`, semicolon = `%3B`, parentheses = `%28` `%29`, ampersand = `%26`, `#` = `%23`.
 - Never leave a raw `&` or `#` inside a title.
 
 **Labels:**
