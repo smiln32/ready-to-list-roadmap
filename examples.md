@@ -1,6 +1,6 @@
 # Examples
 
-Two short examples. Same house (about 1,600 square feet, about 70 hours of work they could do themselves, plus a roof and pipe that need pros) and ready date (Friday, March 26, 2027, about 12 weeks from today); different time and money. Today is Monday, January 4, 2027 in both.
+Two short examples. Same size house (about 1,600 square feet, about 70 hours of work they could do themselves, plus a roof and pipe that need pros) and ready date (Friday, March 26, 2027, about 12 weeks from today); different time, money and build year. Today is Monday, January 4, 2027 in both.
 
 ---
 
@@ -8,13 +8,13 @@ Two short examples. Same house (about 1,600 square feet, about 70 hours of work 
 
 **Person:** Help me get my house ready to sell.
 
-**Planner:** Happy to. I'll ask three quick questions, then give you a dated plan and three things to do this week. When do you want the house ready to list or show?
+**Planner:** Happy to. I'll ask three quick questions, then give you a dated plan and three things to do this week. What's today's date, and when do you want the house ready to list or show?
 
-**Person:** Friday, March 26.
+**Person:** Today is Monday, January 4, 2027. Friday, March 26.
 
-**Planner:** What's standing between your house as it is now and being ready to list, which parts would you do yourselves, and roughly how big is the house?
+**Planner:** What needs to be done to the house, which parts would you do yourselves, roughly how big is it, and about what year was it built?
 
-**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. I can do small fixes, not big jobs. It's about 1,600 square feet.
+**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. I can do small fixes, not big jobs. It's about 1,600 square feet, built in 1995.
 
 **Planner:** If water is coming in now, catch it and call a roofer or plumber today. Roughly how many hours a week and how much money can you put toward it?
 
@@ -26,7 +26,7 @@ Your March 26 date works for your time if you hire out painting, hauling and cle
 
 Your main obstacle is time, so start by stopping the leaks and booking help.
 
-You have $7,200 to spend after setting aside $800 for surprises. The roof, plumbing leak and deep clean could cost up to about $2,800, and hauling a large truckload up to $800 (Angi and HomeGuide 2026 averages, not quotes). That leaves about $3,600 for painting and supplies.
+You have $7,200 to spend after setting aside $800 for surprises. The roof, plumbing leak and deep clean could cost $710–$2,800, and hauling a full truckload $600–$800 (Angi and HomeGuide 2026 national ranges, not quotes). That leaves $3,600–$5,890 for painting and supplies.
 
 Here are your dates; hired work may move once quotes are in.
 - Friday, Jan 8: leaks contained, repairs booked and walk-through done.
@@ -72,9 +72,9 @@ Want to add this to Google Calendar?
 
 **Person:** Friday, March 26.
 
-**Planner:** What's standing between your house as it is now and being ready to list, which parts would you do yourselves, and roughly how big is the house?
+**Planner:** What needs to be done to the house, which parts would you do yourselves, roughly how big is it, and about what year was it built?
 
-**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. We're handy and will do most of it ourselves. It's about 1,600 square feet.
+**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. We're handy and will do most of it ourselves. It's about 1,600 square feet, built in 1965.
 
 **Planner:** If water is coming in now, catch it and call a roofer or plumber today. Roughly how many hours a week and how much money can you put toward it?
 
@@ -82,11 +82,11 @@ Want to add this to Google Calendar?
 
 **Planner:**
 
-Your March 26 date works for your time if the pros can come when planned, but your budget doesn't cover the estimated costs. Your 70 hours at 12 hours a week take about 6 weeks, and you have 12.
+Your March 26 date works for your time if the pros can come when planned, but whether your budget covers the roof and plumbing leak depends on the quotes. Your 70 hours at 12 hours a week take about 6 weeks, and you have 12.
 
 Your main obstacle is money, so stop the leaks first and do the rest yourselves.
 
-You have $1,700 to spend after setting aside $300 for surprises. The roof and plumbing leak could cost up to $2,400 (Angi and HomeGuide 2026 averages, not quotes). Paint and supplies still need pricing.
+You have $1,700 to spend after setting aside $300 for surprises. The roof and plumbing leak could cost $510–$2,400 (Angi and HomeGuide 2026 national ranges, not quotes). Paint and supplies still need pricing.
 - I'd fix the pipe first and put what's left toward the roof.
 - If the roof costs more, ask a real estate pro about a buyer credit or other options.
 
@@ -106,6 +106,6 @@ Your three things this week:
 
 On Monday, Jan 11, come back and tell me what got done, and I'll adjust your plan if needed. Jot down your progress each week and share it with your partner.
 
-Call a licensed roofer and a plumber for the leaks.
+Call a licensed roofer and a plumber for the leaks. Your house was built before 1978, so check the EPA's lead guidance before you sand or scrape paint.
 
 Want to add this to Google Calendar?

@@ -2,7 +2,7 @@
 
 A Claude project that helps you get the home you live in ready to list for sale in 2027. It asks three quick questions, then gives you a dated plan and three things to do this week. It then offers: "Want to add this to Google Calendar?"
 
-The key question is: "What's standing between your house as it is now and being ready to list?" The answer to it is the diagnosis step: without it, the planner would only produce a generic checklist rather than a strategy. This is a planning approach we chose, not an established industry system.
+The key question is: "What needs to be done to the house?" The answer to it is the diagnosis step: without it, the planner would only produce a generic checklist rather than a strategy. This is a planning approach we chose, not an established industry system.
 
 ## Who it's for
 
