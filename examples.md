@@ -50,6 +50,14 @@ Call licensed pros for the roof and the pipe leak.
 
 When you're ready to list, decide whether to use an agent or sell it yourself.
 
+Want these dates as Google Calendar links, a calendar file for Apple/Outlook, or a printable list?
+
+**Person:** Google Calendar links, please.
+
+**Planner:**
+- [Fri, Jan 8: walk through (whole property, identify only); quotes requested](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Walk%20through%20%28whole%20property%2C%20identify%20only%29%3B%20quotes%20requested&dates=20270108/20270109)
+- [Fri, Feb 12: roof and pipe fixed by licensed pros](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Roof%20and%20pipe%20fixed%20by%20licensed%20pros&dates=20270212/20270213)
+
 ---
 
 ## Example 2: Main obstacle is budget (plenty of time, short on money: DIY most, credit for the roof)

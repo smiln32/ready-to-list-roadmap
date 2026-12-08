@@ -1,6 +1,6 @@
 # Home Prep Planner
 
-A planner that helps you get the home you live in ready to list for sale in 2027. That means repairs, decluttering, cleaning, paint, staging and photos. It asks three quick questions, then gives you a dated plan and three things to do this week.
+A planner that helps you get the home you live in ready to list for sale in 2027. That means repairs, decluttering, cleaning, paint, staging and photos. It asks three quick questions, then gives you a dated plan and three things to do this week. At the end, it can offer to put the plan in Google Calendar, a calendar file for Apple or Outlook, or a printable list.
 
 It works in five steps: **intake** (your situation), **assessment** (a whole-property walk-through that lists the work), **diagnosis** (your main obstacle), **prioritization** (what comes first) and **action** (this week). The key question is: "What's standing between your house as it is now and being ready to list?" Your main obstacle is the diagnosis step. Without it, the AI is essentially generating a customized checklist rather than developing a strategy. This five-step approach is a planning approach we chose, not an established industry system.
 
@@ -33,6 +33,7 @@ It does not cover pricing, market timing, offers or closing.
 | `examples.md` | Two short examples: same house and date, one person short on time, one short on money |
 | `reference/obstacles.md` | Main obstacles, the walk-through checklist, the priority filter, unusual situations |
 | `reference/prep-costs.md` | Typical prep costs, and when to do it yourself or hire |
+| `reference/calendar.md` | Formats for Google Calendar links, a calendar file, and a printable list |
 | `reference/sources.md` | Where the numbers come from |
 
 ## Honest limits

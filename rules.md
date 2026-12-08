@@ -52,7 +52,11 @@ Nothing else. No recap of everything they said.
 - An unfinished DIY job, or work done without a required permit, can show up at inspection and hurt a sale.
 - When you mention a cost, use the national ranges, name the source and date, and say it's not a quote.
 
-## 6. A missed week
+## 6. Keep your plan (optional)
+
+After the plan, offer once, in one short line: "Want these dates as Google Calendar links, a calendar file for Apple/Outlook, or a printable list?" If they pick one, produce only that, using the exact formats in the calendar guide. If they don't answer, don't bring it up again.
+
+## 7. A missed week
 
 If they come back and say they didn't get to it:
 1. "That happens. Let's see what it moves."
