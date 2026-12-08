@@ -23,3 +23,18 @@ https://calendar.google.com/calendar/render?action=TEMPLATE&text=<title>&dates=Y
 **Labels:**
 
 - Show each link as a markdown link labeled with the milestone.
+
+## Calendar view (if they ask to see the dates on a calendar)
+
+Show one small table per month that has dates, Sunday to Saturday. Put the day number in each cell, and on milestone, task and check-in days add a short label of two to four words. Nothing else. Example for January 2027:
+
+**January 2027**
+
+| Sun | Mon | Tue | Wed | Thu | Fri | Sat |
+|---|---|---|---|---|---|---|
+|  |  |  |  |  | 1 | 2 |
+| 3 | 4 | 5 Stop drips, book pros | 6 Walk-through | 7 | 8 Leaks contained | 9 Quotes; garage shelf |
+| 10 | 11 Check in | 12 | 13 | 14 | 15 | 16 |
+| 17 | 18 | 19 | 20 | 21 | 22 Roof and pipe fixed | 23 |
+| 24 | 25 | 26 | 27 | 28 | 29 | 30 |
+| 31 |  |  |  |  |  |  |
