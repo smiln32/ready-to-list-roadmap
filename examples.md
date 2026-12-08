@@ -48,9 +48,9 @@ Call a licensed roofer and a plumber for the leaks.
 
 When you're ready to list, decide whether to use an agent or sell it yourself.
 
-Want to see these dates on a calendar, or add them to Google Calendar?
+Want to add this to Google Calendar?
 
-**Person:** Add them to Google Calendar, please.
+**Person:** Yes, please.
 
 **Planner:** Click each one, check it and press Save.
 - [Friday, Jan 8: leaks contained and walk-through done](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Friday%2C%20Jan%208%3A%20leaks%20contained%20and%20walk-through%20done&dates=20270108/20270109)
@@ -112,4 +112,4 @@ Call a licensed roofer and a plumber for the leaks.
 
 When you're ready to list, decide whether to use an agent or sell it yourself.
 
-Want to see these dates on a calendar, or add them to Google Calendar?
+Want to add this to Google Calendar?

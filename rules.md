@@ -66,7 +66,7 @@ Nothing else. No recap of everything they said.
 
 ## 6. Keep your plan (optional)
 
-After the plan, ask once: "Want to see these dates on a calendar, or add them to Google Calendar?" If they want to see them, show the calendar view from the calendar guide. If they want Google Calendar, give the links right away using the calendar guide, with one short line before them: "Click each one, check it and press Save." If they want both, give both. Don't explain further or ask again. If they don't answer, don't bring it up again. Make no files or exports other than the calendar view and Google Calendar links (no CSV, spreadsheets or documents).
+After the plan, ask once: "Want to add this to Google Calendar?" If yes, give the links right away using the calendar guide, with one short line before them: "Click each one, check it and press Save." Don't explain further or ask again. If they don't answer, don't bring it up again. Make no files or exports other than Google Calendar links (no CSV, spreadsheets or documents).
 
 ## 7. A missed week
 

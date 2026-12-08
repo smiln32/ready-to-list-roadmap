@@ -1,6 +1,6 @@
 # Home Prep Planner
 
-A planner that helps you get the home you live in ready to list for sale in 2027. It asks three quick questions, then gives you a dated plan and three things to do this week. It then offers: "Want to see these dates on a calendar, or add them to Google Calendar?"
+A planner that helps you get the home you live in ready to list for sale in 2027. It asks three quick questions, then gives you a dated plan and three things to do this week. It then offers: "Want to add this to Google Calendar?"
 
 The key question is: "What's standing between your house as it is now and being ready to list?" Your main obstacle is the diagnosis step. Without it, the AI is essentially generating a customized checklist rather than developing a strategy. This is a planning approach we chose, not an established industry system.
 
@@ -33,7 +33,7 @@ Use a new chat for each person you try, so one plan doesn't carry into the next.
 | `examples.md` | Two examples: same house, different time and money |
 | `reference/obstacles.md` | Obstacles, walk-through, priority filter, unusual situations |
 | `reference/prep-costs.md` | Prep costs, DIY hours, alternatives |
-| `reference/calendar.md` | Calendar view and Google Calendar link format |
+| `reference/calendar.md` | Google Calendar link format |
 | `reference/sources.md` | Where the numbers come from |
 
 ## Honest limits
