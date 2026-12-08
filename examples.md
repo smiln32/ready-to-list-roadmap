@@ -1,92 +1,94 @@
 # Examples
 
-Two short examples. Same opening words, different answers, different plans. Today is Monday, January 4, 2027 in both.
+Two short examples. Same goal, same house list (about 80 hours of DIY work), same ready date: Friday, March 26, 2027 (81 days, about 12 weeks from today). Different time and money, different plans. Today is Monday, January 4, 2027 in both.
+
+The house list: roof leak, leaking pipe under the sink, packed garage and basement, small fixes, paint in three rooms, yard cleanup, deep clean, staging and photos. Hour splits are rough estimates for this house.
 
 ---
 
-## Example 1: The date fits
+## Example 1: Short on time, plenty of money (hire out the big time jobs)
 
 **Person:** Help me get my house ready to sell.
 
 **Planner:** Happy to. I'll ask three quick questions, then give you a dated plan and three things to do this week. When do you want the house ready to list or show?
 
-**Person:** Friday, April 30. Mostly paint in two rooms and clear out the garage.
+**Person:** Friday, March 26.
 
 **Planner:** What needs fixing, cleaning, or freshening up, and which of those would you do yourselves?
 
-**Person:** Nothing's broken. We'll do the paint and the garage ourselves.
+**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. I can do small fixes, not big jobs.
 
 **Planner:** Roughly how many hours a week and how much money can you put toward it?
 
-**Person:** About 6 hours a week, and around $500.
+**Person:** About 4 hours a week, and up to $8,000.
 
 **Planner:**
 
-**Your April 30 date works.** Two rooms of paint and the garage are roughly 25 to 30 hours of your own time (a rough estimate). At 6 hours a week, that's about 5 weeks, and you have about 16.
+**Your March 26 date works if you hire out the big time jobs.** Doing it all yourselves is about 80 hours: 80 ÷ 4 a week = 20 weeks, and you have 12. Hire out painting, hauling and the deep clean, and about 20 hours are left: 5 weeks.
+
+**Money:** $8,000 minus a 10% cushion ($800) = $7,200 to use. Hired work, high ends of national ranges (Angi, HomeGuide, 2026; not quotes): painting $3,090, junk $372, pipe $850, roof $1,970, clean $400 = $6,682. It fits.
 
 **Your dates.**
-- Fri, Jan 8: walk through and list the work.
-- Fri, Jan 29: garage cleared.
-- Fri, Mar 5: two rooms painted.
-- Fri, Apr 9: deep clean.
-- Fri, Apr 16: stage with what you have.
-- Fri, Apr 23: photos.
-- Fri, Apr 30: ready to list.
+- Fri, Jan 8: walk through and list the work; quotes requested.
+- Fri, Feb 12: roof and pipe fixed by licensed pros.
+- Fri, Feb 19: garage and basement cleared.
+- Fri, Mar 5: three rooms painted (hired).
+- Fri, Mar 12: small fixes and yard.
+- Fri, Mar 19: deep clean (hired), stage.
+- Fri, Mar 26: photos, ready to list.
 
 **This week.**
-1. **Tuesday, Jan 5, 7 p.m.:** walk through the house with a notepad and list everything to do. Done = one list.
-2. **Wednesday, Jan 6, 7 p.m.:** if it's Wednesday evening, sort one garage shelf into keep, donate and toss (a tiny start on the garage). Done = one shelf sorted.
-3. **Saturday, Jan 9, 9 a.m.:** pick paint colors for the two rooms. Done = colors chosen and paint bought.
+1. **Tuesday, Jan 5, 7 p.m.:** if it's Tuesday evening, ask two painters, two roofers and a plumber for quotes. Done = requests sent.
+2. **Wednesday, Jan 6, 7 p.m.:** walk through and list the work. Done = one list.
+3. **Saturday, Jan 9, 10 a.m.:** sort one garage shelf into keep, donate and toss. Done = one shelf sorted.
 
 Check in with me on Monday, Jan 11.
+
+Call licensed pros for the roof and the pipe leak.
 
 When you're ready to list, decide whether to use an agent or sell it yourself.
 
 ---
 
-## Example 2: The date doesn't fit
+## Example 2: Plenty of time, short on money (DIY most, credit for the roof)
 
 **Person:** Help me get my house ready to sell.
 
 **Planner:** Happy to. I'll ask three quick questions, then give you a dated plan and three things to do this week. When do you want the house ready to list or show?
 
-**Person:** Friday, January 29. The roof leaks, the kitchen is dated, and the basement is packed.
+**Person:** Friday, March 26.
 
 **Planner:** What needs fixing, cleaning, or freshening up, and which of those would you do yourselves?
 
-**Person:** We can paint and clear the basement. The roof is beyond us.
+**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. We're handy and will do most of it ourselves.
 
 **Planner:** Roughly how many hours a week and how much money can you put toward it?
 
-**Person:** About 2 hours a week, and maybe $1,500.
+**Person:** About 12 hours a week, and around $2,000.
 
 **Planner:**
 
-**I don't think January 29 works.** At 2 hours a week, you have about 7 hours before then, and the basement and paint alone are more than that (a rough estimate). The roof needs a licensed roofer, who has to quote and schedule first.
+**Your March 26 date works if you do most of it yourselves.** Everything but the roof is about 70 hours: 70 ÷ 12 a week = about 6 weeks, and you have 12.
 
-I'd aim for **Friday, March 12** and skip the kitchen, since a remodel takes months. If you must keep January 29, just clear the basement and get the roof leak fixed by a licensed roofer. A leak is a safety item, so fix it rather than offering a credit.
-
-Want me to plan for March 12?
-
-**Person:** Yes.
-
-**Planner:**
+**Money:** $2,000 minus a 15% cushion ($300) = $1,700 to use. Pipe leak repair: $150–$850 (HomeGuide, 2026). Roof repair: $395–$1,970 (Angi, October 2026). Both could cost $2,820, over $1,700. Fix the pipe; offer buyers a credit for the roof.
 
 **Your dates.**
-- Fri, Jan 8: walk through and list the work; start clearing the basement.
-- Fri, Jan 22: two roof quotes, with start dates.
-- Fri, Feb 19: roof fixed by a licensed roofer (adjust once a quote gives a real date).
-- Fri, Feb 26: basement cleared, then painted.
-- Fri, Mar 5: deep clean and stage.
-- Fri, Mar 12: photos, ready to list.
+- Fri, Jan 8: walk through and list the work; start the garage.
+- Fri, Jan 22: pipe fixed (plumber); roof quotes in.
+- Fri, Feb 5: garage and basement cleared.
+- Fri, Feb 19: small fixes done.
+- Fri, Mar 5: three rooms painted.
+- Fri, Mar 12: yard tidied; deep clean.
+- Fri, Mar 19: stage and photos.
+- Fri, Mar 26: ready to list, roof credit noted.
 
 **This week.**
-1. **Tuesday, Jan 5, 6 p.m.:** if it's Tuesday evening, call or email two roofers for quotes (a small first step). Done = both visits booked.
-2. **Wednesday, Jan 6, 6 p.m.:** sort one box in the basement into keep, donate and toss. Done = one box sorted.
-3. **Sunday, Jan 10, 2 p.m.:** list what you'd paint and how much paint you need. Done = a short shopping list.
+1. **Tuesday, Jan 5, 6 p.m.:** if it's Tuesday evening, ask a plumber and two roofers for quotes. Done = requests sent.
+2. **Wednesday, Jan 6, 6 p.m.:** walk through and list the work. Done = one list.
+3. **Saturday, Jan 9, 9 a.m.:** sort one garage shelf into keep, donate and toss. Done = one shelf sorted.
 
 Check in with me on Monday, Jan 11.
 
-Call a licensed roofer for the leak. Nationally, Angi put most roof repairs between $395 and $1,970 (October 2026), which is a range, not a quote.
+Get roofer quotes to set the credit. A credit for a leak may not satisfy a lender; check with a real estate pro.
 
 When you're ready to list, decide whether to use an agent or sell it yourself.

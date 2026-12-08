@@ -26,7 +26,7 @@ It does not cover pricing, market timing, offers or closing.
 |---|---|
 | `identity.md` | Who the planner is and what it covers |
 | `rules.md` | The three questions, how it builds the plan, missed weeks |
-| `examples.md` | Two short examples: one where the date fits, one where it doesn't |
+| `examples.md` | Two short examples: same house and date, one person short on time, one short on money |
 | `reference/prep-costs.md` | Typical prep costs, and when to do it yourself or hire |
 | `reference/sources.md` | Where the numbers come from |
 
