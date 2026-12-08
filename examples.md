@@ -38,8 +38,8 @@ Two short examples. Same house (about 80 hours of DIY work) and ready date (Frid
 - Fri, Mar 26: photos, ready to list.
 
 **This week.**
-1. **Tuesday, Jan 5, 7 p.m.:** if it's Tuesday evening, ask two painters, two roofers and a plumber for quotes. Done = requests sent.
-2. **Wednesday, Jan 6, 7 p.m.:** walk through the whole property and list the work. Done = one list.
+1. **Tuesday, Jan 5, 7 p.m.:** walk through the whole property and list the work. Done = one list.
+2. **Wednesday, Jan 6, 7 p.m.:** ask two painters, two roofers and a plumber for quotes. Done = requests sent.
 3. **Saturday, Jan 9, 10 a.m.:** sort one garage shelf into keep, donate and toss. Done = one shelf sorted.
 
 Check in with me on Monday, Jan 11.
@@ -93,8 +93,8 @@ Want to add this to Google Calendar?
 - Fri, Mar 26: ready to list; roof credit noted.
 
 **This week.**
-1. **Tuesday, Jan 5, 6 p.m.:** if it's Tuesday evening, ask a plumber and two roofers for quotes. Done = requests sent.
-2. **Wednesday, Jan 6, 6 p.m.:** walk through the whole property and list the work. Done = one list.
+1. **Tuesday, Jan 5, 6 p.m.:** walk through the whole property and list the work. Done = one list.
+2. **Wednesday, Jan 6, 6 p.m.:** ask a plumber and two roofers for quotes. Done = requests sent.
 3. **Saturday, Jan 9, 9 a.m.:** sort one garage shelf into keep, donate and toss. Done = one shelf sorted.
 
 Check in with me on Monday, Jan 11.
