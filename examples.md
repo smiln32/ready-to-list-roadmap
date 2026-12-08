@@ -50,9 +50,9 @@ Call licensed pros for the roof and the pipe leak.
 
 When you're ready to list, decide whether to use an agent or sell it yourself.
 
-Want these dates as Google Calendar links, a calendar file for Apple/Outlook, or a printable list?
+Want to add this to Google Calendar?
 
-**Person:** Google Calendar links, please.
+**Person:** Yes, please.
 
 **Planner:**
 - [Fri, Jan 8: walk through (whole property, identify only); quotes requested](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Walk%20through%20%28whole%20property%2C%20identify%20only%29%3B%20quotes%20requested&dates=20270108/20270109)
