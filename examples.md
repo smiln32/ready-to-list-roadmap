@@ -16,7 +16,7 @@ Two short examples. Same house (about 1,600 square feet, about 70 hours of work 
 
 **Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. I can do small fixes, not big jobs. It's about 1,600 square feet.
 
-**Planner:** Roughly how many hours a week and how much money can you put toward it?
+**Planner:** For the leaks, don't wait on the plan: put buckets under the drips, shut off the water to the leaking pipe if you can, and call a roofer and a plumber today. Roughly how many hours a week and how much money can you put toward it?
 
 **Person:** About 4 hours a week, and up to $8,000.
 
@@ -78,24 +78,24 @@ Want to add this to Google Calendar?
 
 **Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. We're handy and will do most of it ourselves. It's about 1,600 square feet.
 
-**Planner:** Roughly how many hours a week and how much money can you put toward it?
+**Planner:** For the leaks, don't wait on the plan: put buckets under the drips, shut off the water to the leaking pipe if you can, and call a roofer and a plumber today. Roughly how many hours a week and how much money can you put toward it?
 
 **Person:** About 12 hours a week, and around $2,000.
 
 **Planner:**
 
-Your March 26 date works for your time if the pros can come when planned, but your budget doesn't cover everything. Your 70 hours at 12 hours a week take about 6 weeks, and you have 12.
+Your March 26 date works for your time if the pros can come when planned, but your budget doesn't cover the estimated costs. Your 70 hours at 12 hours a week take about 6 weeks, and you have 12.
 
 Your main obstacle is money, so stop the leaks first and do the rest yourselves.
 
-You have $1,700 to spend after setting aside $300 for surprises. Fixing the roof and the plumbing leak could cost up to $2,400, based on Angi and HomeGuide's 2026 national guides (not quotes; local prices vary). Paint and supplies still need pricing.
+You have $1,700 to spend after setting aside $300 for surprises. The roof and plumbing leak could cost up to $2,400, based on Angi and HomeGuide's 2026 national guides (not quotes; local prices vary). Paint and supplies still need pricing.
 - I'd fix the pipe first and put what's left toward the roof.
 - If the roof costs more, ask a real estate pro about a buyer credit or other options.
 
 Here are your dates; hired work may move once quotes are in.
 - Friday, Jan 8: leaks contained, repairs booked and walk-through done.
 - Friday, Jan 22: pipe fixed by a plumber, and roof quotes in.
-- Friday, Feb 12: roof fixed, or a funded plan or a real estate pro's advice in hand; March 26 depends on it.
+- Friday, Feb 12: roof repaired, or an alternative agreed with a real estate pro; until then, March 26 is provisional.
 - Friday, Feb 19: garage, basement and small fixes done (DIY).
 - Friday, Mar 5: three rooms painted (DIY).
 - Friday, Mar 19: yard, deep clean, staging and photos done.
