@@ -50,7 +50,7 @@ Nothing else. No recap of everything they said.
 
 - Respect what they want to do themselves if it's a reasonable job for them.
 - An unfinished DIY job, or work done without a required permit, can show up at inspection and hurt a sale.
-- When you mention a cost, use the national ranges, name the source and date, and say it's not a quote.
+- When you mention a cost, use the national ranges, name the source in plain words for the user with its date (for example, "about $400, based on Angi's 2026 national cost guide"), say it's not a quote, and that local prices vary.
 
 ## 6. Keep your plan (optional)
 
