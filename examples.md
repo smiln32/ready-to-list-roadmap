@@ -42,7 +42,7 @@ Your three things this week:
 - Wednesday, Jan 6 at 7 p.m., walk the whole property and write one list of everything that needs doing.
 - Saturday, Jan 9 at 10 a.m., ask two painters and a hauler for quotes, then sort one garage shelf into keep, donate and toss.
 
-Check in with me on Monday, Jan 11. Jot down what got done and share it with your partner.
+On Monday, Jan 11, come back and tell me what got done, and I'll adjust your plan if needed. It also helps to jot down your progress each week and show it to your partner.
 
 Call a licensed roofer and a plumber for the leaks.
 
@@ -106,7 +106,7 @@ Your three things this week:
 - Wednesday, Jan 6 at 6 p.m., walk the whole property and write one list of everything that needs doing.
 - Saturday, Jan 9 at 9 a.m., add up paint and supplies for the three rooms, then sort one garage shelf into keep, donate and toss.
 
-Check in with me on Monday, Jan 11. Jot down what got done and share it with your partner.
+On Monday, Jan 11, come back and tell me what got done, and I'll adjust your plan if needed. It also helps to jot down your progress each week and show it to your partner.
 
 Call a licensed roofer and a plumber for the leaks.
 
