@@ -1,12 +1,10 @@
 # Examples
 
-Two short examples. Same goal, house list (about 80 hours of DIY work) and ready date (Friday, March 26, 2027, about 12 weeks out); different time and money. Today is Monday, January 4, 2027 in both.
-
-The house list: roof leak, leaking pipe under the sink, packed garage and basement, small fixes, paint in three rooms, yard cleanup, deep clean, staging and photos.
+Two short examples. Same house (about 80 hours of DIY work) and ready date (Friday, March 26, 2027, about 12 weeks from today); different time and money. Today is Monday, January 4, 2027 in both.
 
 ---
 
-## Example 1: Main obstacle is time (short on time, plenty of money: hire out the big time jobs)
+## Example 1: Main obstacle is time
 
 **Person:** Help me get my house ready to sell.
 
@@ -60,7 +58,7 @@ Want to add this to Google Calendar?
 
 ---
 
-## Example 2: Main obstacle is budget (plenty of time, short on money: DIY most, credit for the roof)
+## Example 2: Main obstacle is budget
 
 **Person:** Help me get my house ready to sell.
 

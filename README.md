@@ -1,16 +1,14 @@
 # Home Prep Planner
 
-A planner that helps you get the home you live in ready to list for sale in 2027. It asks three quick questions, then gives you a dated plan and three things to do this week. At the end, it asks if you want to add the plan to Google Calendar (Apple, Outlook and a printable list work too, if you ask).
+A planner that helps you get the home you live in ready to list for sale in 2027. It asks three quick questions, then gives you a dated plan and three things to do this week. It then offers: "Want to add this to Google Calendar?"
 
 The key question is: "What's standing between your house as it is now and being ready to list?" Your main obstacle is the diagnosis step. Without it, the AI is essentially generating a customized checklist rather than developing a strategy. This is a planning approach we chose, not an established industry system.
 
-Drop this folder into a Claude project and Claude becomes the planner.
-
 ## Who it's for
 
-Homeowners who want their house ready to list or show, and want a simple plan that fits their time and budget. Two people with different answers get different plans.
+Homeowners who want a simple plan to get ready to list or show, fitted to their time and budget. Two people with different answers get different plans.
 
-## Set it up (about two minutes)
+## Set it up
 
 1. Create a new Claude project.
 2. Add every file in this folder, including the `reference/` files.
@@ -27,14 +25,14 @@ Homeowners who want their house ready to list or show, and want a simple plan th
 | File | Job |
 |---|---|
 | `identity.md` | Who the planner is and what it covers |
-| `rules.md` | The three questions, the diagnosis, how it builds the plan, missed weeks |
-| `examples.md` | Two short examples: same house and date, one person short on time, one short on money |
-| `reference/obstacles.md` | Main obstacles, the walk-through checklist, the priority filter, unusual situations |
-| `reference/prep-costs.md` | Typical prep costs, and when to do it yourself or hire |
-| `reference/calendar.md` | Formats for Google Calendar links, a calendar file, and a printable list |
+| `rules.md` | The three questions, the diagnosis, the plan, missed weeks |
+| `examples.md` | Two examples: same house, different time and money |
+| `reference/obstacles.md` | Obstacles, walk-through, priority filter, unusual situations |
+| `reference/prep-costs.md` | Prep costs, DIY hours, alternatives |
+| `reference/calendar.md` | Google Calendar, calendar file and printable list formats |
 | `reference/sources.md` | Where the numbers come from |
 
 ## Honest limits
 
-- It plans. It does not give legal, tax or lending advice.
-- Hours needed for DIY prep are rough estimates. Check them against your own pace and real quotes.
+- No legal, tax or lending advice.
+- DIY hours are rough estimates.
