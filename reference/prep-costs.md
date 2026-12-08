@@ -26,7 +26,7 @@ Painting one room often takes 2 to 8 hours (Angi cost guide, July 2026, source 2
 
 Offer two or three of these when time or money is tight.
 
-- **Declutter:** do it yourselves, donation pickup, junk hauler, dumpster rental.
+- **Declutter:** do it yourselves, donation pickup, junk hauler, dumpster rental, storage unit, professional organizer, or move out first and finish after (if they've found their next home).
 - **Small repairs:** do it yourselves, handyman, fix only what buyers notice.
 - **Big repairs (roof, electrical, structural):** licensed pro only; ask a real estate pro about a buyer credit or selling as-is.
 - **Paint:** do it yourselves, hired painter, touch-ups or high-traffic rooms only.
