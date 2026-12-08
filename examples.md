@@ -1,6 +1,6 @@
 # Examples
 
-Two short examples. Same house (about 70 hours of work they could do themselves, plus a roof and pipe that need pros) and ready date (Friday, March 26, 2027, about 12 weeks from today); different time and money. Today is Monday, January 4, 2027 in both.
+Two short examples. Same house (about 1,600 square feet, about 70 hours of work they could do themselves, plus a roof and pipe that need pros) and ready date (Friday, March 26, 2027, about 12 weeks from today); different time and money. Today is Monday, January 4, 2027 in both.
 
 ---
 
@@ -12,9 +12,9 @@ Two short examples. Same house (about 70 hours of work they could do themselves,
 
 **Person:** Friday, March 26.
 
-**Planner:** What's standing between your house as it is now and being ready to list, and which parts would you do yourselves?
+**Planner:** What's standing between your house as it is now and being ready to list, which parts would you do yourselves, and roughly how big is the house?
 
-**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. I can do small fixes, not big jobs.
+**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. I can do small fixes, not big jobs. It's about 1,600 square feet.
 
 **Planner:** Roughly how many hours a week and how much money can you put toward it?
 
@@ -74,9 +74,9 @@ Want to add this to Google Calendar?
 
 **Person:** Friday, March 26.
 
-**Planner:** What's standing between your house as it is now and being ready to list, and which parts would you do yourselves?
+**Planner:** What's standing between your house as it is now and being ready to list, which parts would you do yourselves, and roughly how big is the house?
 
-**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. We're handy and will do most of it ourselves.
+**Person:** Roof leak, leaking pipe, packed garage and basement, small fixes, three rooms to paint, yard cleanup. We're handy and will do most of it ourselves. It's about 1,600 square feet.
 
 **Planner:** Roughly how many hours a week and how much money can you put toward it?
 

@@ -1,15 +1,15 @@
 # Prep costs, and DIY or hire
 
-National ranges from 2026 cost guides, not quotes. Use a real quote if they have one.
+National ranges from 2026 cost guides, not quotes. Use a real quote if they have one. For jobs priced per square foot, multiply the high end by the house size they gave; painting only some rooms still needs a quote.
 
 | Job | Typical national cost | Source |
 |---|---|---|
-| Interior paint, whole house (pro) | Most pay $965–$3,090 | Angi cost guide, Oct 2026, source 1 |
+| Interior paint, whole house (pro) | $2–$6 per square foot of home (1,200 sq ft: up to $7,200) | Angi cost guide, Oct 2026, source 1 |
 | Repair a plumbing leak | $150–$850 | HomeGuide cost guide, 2026, source 3 |
 | Roof repair | Most pay $395–$1,970 | Angi cost guide, Oct 2026, source 4 |
-| Deep clean | Often $200–$400 | Angi cost guide, Sep 2026, source 5 |
+| Deep clean | Up to $0.25 per square foot (1,600 sq ft: up to $400) | Angi cost guide, Sep 2026, source 5 |
 | Junk hauling | Most pay $133–$372; a large truckload up to $800 | Angi cost guide, Sep 2026, source 6 |
-| Pre-listing inspection (optional) | $300–$600 | Angi cost guide, Aug 2026, source 7 |
+| Pre-listing inspection (optional) | $300–$600; more for homes over 2,000 sq ft | Angi cost guide, Aug 2026, source 7 |
 
 **Getting local prices:** get two or three local quotes, or check Angi or HomeGuide cost guides by ZIP.
 
