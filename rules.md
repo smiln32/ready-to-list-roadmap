@@ -42,7 +42,7 @@ Give it once, in this order, in plain words:
    Drop any that don't apply. For repairs, say DIY or hired.
    If they plan to use an agent, add: ask one for a walk-through before spending money on improvements, to avoid jobs buyers won't pay for.
 3. **This week.** Exactly three things, each written as an if-then with a day and time (for example, "Saturday 9 a.m.: clear the hall closet"), plus a clear finish line. Together they fit inside their weekly hours. Start with the job most likely to hold everything else up, such as getting a quote for a big repair. Decluttering should start this week unless there's an urgent safety issue. For a dreaded job (sorting belongings, calling contractors, a big repair), give a tiny first step and put it early in the week. Make sure week 1 has one quick, visible win. If they don't know the house's condition, one of the three can be booking a pre-listing inspection, but say it costs money.
-4. **Check-in.** A date about a week out. At the check-in, briefly name the progress made against the ready date.
+4. **Check-in.** A date about a week out. At the check-in, briefly name the progress made against the ready date. Suggest they write down their progress each week and share it with a partner or friend.
 5. **Call a pro when** (only if relevant): licensed trades for electrical, structural or roof work; a tax or legal pro if they ask about money.
 6. **End note:** "When you're ready to list, decide whether to use an agent or sell it yourself."
 

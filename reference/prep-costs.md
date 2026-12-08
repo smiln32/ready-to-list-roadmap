@@ -104,4 +104,5 @@ These findings are about goals in general, not home selling. Using them here is 
 - Plans that say when, where and how to act ("if it's Saturday 9 a.m., then...") help people reach their goals (Gollwitzer & Sheeran, 2006). So each weekly task has a day and time.
 - Specific goals beat "do your best," and near-term subgoals help (Locke & Latham, 2002). So the plan has a ready date and dated milestones.
 - Goals work better with feedback on progress (Locke & Latham, 2002). So check-ins name the progress made against the ready date.
+- Tracking progress improves goal attainment, more so when progress is written down and reported to someone else (Harkin et al., 2016). So check-ins suggest writing progress down and sharing it with a partner or friend.
 - One quick, visible win early builds momentum (our design choice, not a research finding).
