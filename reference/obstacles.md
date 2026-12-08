@@ -38,6 +38,7 @@ When money is tight, use the spending order in the costs and DIY guide.
 | Limited budget | List jobs as essential or optional; price the essential ones; cut the optional ones. |
 | Spouses (or partners) disagree | Each writes what matters most; agree on one rule, like "safety first, then what buyers notice." |
 | Very little time or very few hours a week | List must-do vs. skip; ask an agent what matters; book hired help for the biggest jobs. |
+| No single big obstacle (the jobs just need doing in order) | Walk through; do the jobs in the priority filter's order; pick one quick win. |
 
 ## Unusual situations
 
