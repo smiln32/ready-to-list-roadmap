@@ -26,7 +26,7 @@ Your March 26 date works for your time if you hire out painting, hauling and cle
 
 Your main obstacle is time, so start by stopping the leaks and booking help.
 
-You have $7,200 to spend after setting aside $800 for surprises. The roof, plumbing leak and deep clean could cost up to about $2,800, and hauling a large truckload up to $800, based on Angi and HomeGuide's 2026 national guides (not quotes; local prices vary). That leaves about $3,600 for painting and supplies.
+You have $7,200 to spend after setting aside $800 for surprises. The roof, plumbing leak and deep clean could cost up to about $2,800, and hauling a large truckload up to $800 (Angi and HomeGuide 2026 averages, not quotes). That leaves about $3,600 for painting and supplies.
 
 Here are your dates; hired work may move once quotes are in.
 - Friday, Jan 8: leaks contained, repairs booked and walk-through done.
@@ -42,11 +42,9 @@ Your three things this week:
 - Wednesday, Jan 6 at 7 p.m., walk the whole property and list everything that needs doing (about 1½ hours).
 - Saturday, Jan 9 at 10 a.m., ask two painters and a hauler for quotes, then sort one garage shelf into keep, donate and toss (about 1½ hours).
 
-On Monday, Jan 11, come back and tell me what got done, and I'll adjust your plan if needed. It also helps to jot down your progress each week and show it to your partner.
+On Monday, Jan 11, come back and tell me what got done, and I'll adjust your plan if needed. Jot down your progress each week and share it with your partner.
 
 Call a licensed roofer and a plumber for the leaks.
-
-When you're ready to list, decide whether to use an agent or sell it yourself.
 
 Want to add this to Google Calendar?
 
@@ -88,7 +86,7 @@ Your March 26 date works for your time if the pros can come when planned, but yo
 
 Your main obstacle is money, so stop the leaks first and do the rest yourselves.
 
-You have $1,700 to spend after setting aside $300 for surprises. The roof and plumbing leak could cost up to $2,400, based on Angi and HomeGuide's 2026 national guides (not quotes; local prices vary). Paint and supplies still need pricing.
+You have $1,700 to spend after setting aside $300 for surprises. The roof and plumbing leak could cost up to $2,400 (Angi and HomeGuide 2026 averages, not quotes). Paint and supplies still need pricing.
 - I'd fix the pipe first and put what's left toward the roof.
 - If the roof costs more, ask a real estate pro about a buyer credit or other options.
 
@@ -106,10 +104,8 @@ Your three things this week:
 - Wednesday, Jan 6 at 6 p.m., walk the whole property and list everything that needs doing (about 2 hours).
 - Saturday, Jan 9 at 9 a.m., price paint and supplies, then sort one garage shelf into keep, donate and toss (about 3 hours).
 
-On Monday, Jan 11, come back and tell me what got done, and I'll adjust your plan if needed. It also helps to jot down your progress each week and show it to your partner.
+On Monday, Jan 11, come back and tell me what got done, and I'll adjust your plan if needed. Jot down your progress each week and share it with your partner.
 
 Call a licensed roofer and a plumber for the leaks.
-
-When you're ready to list, decide whether to use an agent or sell it yourself.
 
 Want to add this to Google Calendar?
